@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hyper Goat Coffee Dublin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo-container">
+            <img src="sprites/logo.jpeg" alt="HG Logo" class="logo-img">
+            <span class="brand-name">HYPER GOAT <span class="highlight">COFFEE</span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#the-vibe">The Vibe</a></li>
+            <li><a href="#menu-highlights">Offerings</a></li>
+            <li><a href="#locations">Locations & Hours</a></li>
+            <li><a href="https://www.instagram.com/hypergoatcoffee_dublin/" target="_blank"
+                    class="cta-button nav-cta">IG Feed</a></li>
+        </ul>
+        <div class="hamburger">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <img src="sprites/sandwitch%20with%20coffe%20and%20ships%20.png" alt="Coffee Background" class="hero-bg">
+        <div class="hero-content fade-in-up">
+            <h1>FUELLING DUBLIN<br><span class="highlight">ONE GOAT AT A TIME</span></h1>
+            <p>Coffee | Pastries | Sandwiches | Açaí</p>
+            <a href="#locations" class="cta-button main-cta">FIND YOUR LOCAL</a>
+        </div>
+    </header>
+
+    <section id="the-vibe" class="section-pad">
+        <h2 class="section-title fade-in-up">THE HYPER GOAT <span class="highlight">VIBE</span></h2>
+        <p class="section-subtitle fade-in-up">Meet the team, see the energy. Straight from our feed.</p>
+
+        <div class="masonry-grid">
+            <div class="grid-item grid-item--large fade-in-up">
+                <img src="sprites/akai2.png" alt="Acai Bowl" class="grid-img">
+                <div class="grid-overlay">
+                    <h3>MEET THE TEAM</h3>
+                    <p>Our amazing staff make the Goat the Goat.</p>
+                </div>
+            </div>
+            <div class="grid-item grid-item--medium fade-in-up delay-1">
+                <img src="sprites/sandwitch.png" alt="Christmas Sandwich" class="grid-img">
+                <div class="grid-overlay">
+                    <h3>SAMBO SEASON</h3>
+                    <p>Warming up Dublin.</p>
+                </div>
+            </div>
+            <div class="grid-item grid-item--medium fade-in-up delay-2">
+                <img src="sprites/Matcha.png" alt="Matcha Latte" class="grid-img">
+                <div class="grid-overlay">
+                    <h3>SWORDS CASTLE</h3>
+                    <p>Coffee and a walk?</p>
+                </div>
+            </div>
+            <div class="grid-item grid-item--large fade-in-up">
+                <img src="sprites/choco%20cookie.png" alt="Cookie" class="grid-img">
+                <div class="grid-overlay">
+                    <h3>OPERATIONS</h3>
+                    <p>Making things run smooth.</p>
+                </div>
+            </div>
+            <div class="grid-item grid-item--wide fade-in-up delay-1">
+                <img src="sprites/akai.png" alt="Cafe Counter Vibe" class="grid-img">
+                <div class="grid-overlay">
+                    <h3>COMMUNITY</h3>
+                    <p>More than just coffee.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu-highlights" class="section-pad dark-alt-bg">
+        <h2 class="section-title fade-in-up">WHAT WE'RE <span class="highlight">OFFERING</span></h2>
+        <div class="offerings-container">
+            <div class="offering-card fade-in-up">
+                <div class="card-bg" style="background-image: url('sprites/Matcha.png');">
+                </div>
+                <div class="card-content">
+                    <h3>COFFEE</h3>
+                    <p>Specialty brews to get you hyper.</p>
+                </div>
+            </div>
+            <div class="offering-card fade-in-up delay-1">
+                <div class="card-bg" style="background-image: url('sprites/choco%20cookie.png');">
+                </div>
+                <div class="card-content">
+                    <h3>PASTRIES</h3>
+                    <p>Freshly baked daily treats.</p>
+                </div>
+            </div>
+            <div class="offering-card fade-in-up delay-2">
+                <div class="card-bg" style="background-image: url('sprites/akai.png');">
+                </div>
+                <div class="card-content">
+                    <h3>AÇAÍ & SAMBOS</h3>
+                    <p>Fuel for your day, healthy or hearty.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="locations" class="locations-split">
+        <div class="locations-info section-pad">
+            <h2 class="section-title fade-in-up">FIND US IN <span class="highlight">DUBLIN</span></h2>
+            <p class="info-intro fade-in-up">Three spots. Same great energy.</p>
+
+            <div class="location-block fade-in-up">
+                <h3 class="loc-name"><span class="pin-icon">📍</span> TEMPLE BAR</h3>
+                <p class="loc-address">9 Wellington Quay, D02 PK72</p>
+                <div class="loc-hours">
+                    <p><span>Mon - Fri:</span> 8am - 4pm</p>
+                    <p><span>Sat - Sun:</span> 9am - 3pm</p>
+                </div>
+            </div>
+
+            <div class="location-block fade-in-up delay-1">
+                <h3 class="loc-name"><span class="pin-icon">📍</span> THE LIBERTIES</h3>
+                <p class="loc-address">61 Thomas St, D08 W250</p>
+                <div class="loc-hours">
+                    <p><span>Mon - Fri:</span> 7am - 3pm</p>
+                    <p><span>Sat - Sun:</span> 9am - 3pm</p>
+                </div>
+            </div>
+
+            <div class="location-block fade-in-up delay-2">
+                <h3 class="loc-name"><span class="pin-icon">📍</span> SWORDS</h3>
+                <p class="loc-address">27 North St, Townparks, K67 P5W4</p>
+                <div class="loc-hours">
+                    <p><span>Mon - Fri:</span> 8am - 4pm</p>
+                    <p><span>Sat:</span> 9am - 3pm</p>
+                    <p><span>Sun:</span> 10am - 4pm</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="map-container" id="map">
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content section-pad">
+            <div class="footer-brand">
+                <img src="sprites/logo.jpeg" alt="HG Logo" class="logo-img">
+                <h2>HYPER GOAT COFFEE</h2>
+            </div>
+            <div class="footer-links">
+                <a href="https://www.instagram.com/hypergoatcoffee_dublin/" target="_blank">Instagram
+                    @hypergoatcoffee_dublin</a>
+            </div>
+            <p class="copyright">© 2023 Hyper Goat Coffee. Dublin.</p>
+        </div>
+    </footer>
+
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
